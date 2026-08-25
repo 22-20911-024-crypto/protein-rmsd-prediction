@@ -64,7 +64,7 @@ Random Forest was selected as it achieved the lowest validation RMSE among all m
 git clone <your-repo-url>
 cd <repo-name>
 pip install -r requirements.txt
-streamlit run app/app.py
+[streamlit run app/app.py](http://protein-rmsd-predictor.streamlit.app/)
 ```
 
 ## 🧰 Tools & Technologies
@@ -74,4 +74,3 @@ Python · Pandas · NumPy · Scikit-learn · XGBoost · TensorFlow/Keras · SHAP
 ## 👤 Author
 
 **Laraib Nadeem**
-NAVTTC — Artificial Intelligence (Machine Learning & Deep Learning)
